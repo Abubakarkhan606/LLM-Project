@@ -1,0 +1,138 @@
+[
+  {
+    "id": "01b408e8-bd1e-4fee-aa08-e6139b29dd95",
+    "subject": "math",
+    "book": "math 11",
+    "page": 17,
+    "heading": "1.4 Polar Coordinates System",
+    "content": "Polar coordinates are often more convenient than Cartesian coordinates in situations involving circular or rotational symmetry, or when a problem depends on distance from a fixed point and angle relative to a reference direction. Just as the Cartesian coordinate system uses an ordered pair (x, y) to describe the position of a point, the polar coordinate system determines the position of a point using a directed distance r from a fixed origin O (called the pole) and an angle θ that the line connecting the origin to the point makes with the polar axis (typically aligned with the positive x-axis). In polar coordinate system the location of a point P can be described by polar coordinates in the form (r, θ), where r and θ are real numbers. While r is typically considered non-negative (r ≥ 0), it is also possible for r to be negative (r < 0). The value of r changes depending on its sign, and this affects the position of the point in the plane. When r > 0, the angle θ is the measure of any angle in standard position whose terminal side lies along the line connecting the origin to the point P, measured from the polar axis (positive x-axis). For example, the polar coordinates (5, π/4) represent a point 5 units away from pole at an angle of π/4 radians."
+  },
+  {
+    "id": "ef40f971-aeee-4f6e-b568-2ce89e3bd70b",
+    "subject": "math",
+    "book": "math 11",
+    "page": 17,
+    "heading": "Unit 1 Complex Numbers",
+    "content": "When r < 0, the angle θ is the measure of any angle in standard position whose terminal side lies along the line connecting the origin to the point Q, but the point Q is located |r| units in the opposite direction (i.e., θ + π) from the polar axis (positive x-axis). For example, the polar coordinates (-5, π/4) represents a point 5 units away from the pole, but in the direction of π + π/4 = 5π/4 radians. Note (-5, π/4) and (5, 5π/4) represent the same point in the plane"
+  },
+  {
+    "id": "bd4d35be-c01d-40de-9bc6-2f8b3349f40a",
+    "subject": "math",
+    "book": "math 11",
+    "page": 17,
+    "heading": "1.4.1 The Polar Form of a Complex Number",
+    "content": "Consider the adjoining diagram representing the complex number z = x + iy. From the diagram, we see that x = rcosθ and y = rsinθ, where r = |z| is modulus and θ is called an argument of z. Hence x + iy = rcosθ + irsinθ (i) where r = √x² + y² and θ = tan⁻¹ y/x Equation (i) is called the polar form of the complex number z."
+  },
+  {
+    "id": "d8852eab-3207-4767-84cd-c285791301dc",
+    "subject": "math",
+    "book": "math 11",
+    "page": 17,
+    "heading": "Example 12 Express the complex number 1+i√3 in polar form.",
+    "content": "Solution Step – I: Put r cos θ = 1 and r sin θ = √3 Step – II: r² = (1)² + (√3)² ⇒ r² = 1 + 3 = 4 ⇒ r = 2 Step – III: θ = tan⁻¹ √3/1 = tan⁻¹ √3 = 60° Thus 1 + i√3 = 2 cos 60° + i 2 sin 60° Note • If x=0, y>0 then θ=90° • If x=0, y<0 then θ=-90° • If x=0, y=0 then θ is undefined. • If y=0, x>0 then θ=0°. • If y=0, x<0 then θ=180°."
+  },
+  {
+    "id": "067a2c36-3ed4-491a-aa5b-f4c4f033d9b8",
+    "subject": "math",
+    "book": "math 11",
+    "page": 18,
+    "heading": "Principal Argument:",
+    "content": "The principal argument θ of a complex number z = a + bi is the angle between the positive real axis and the line joining (a, b) to the origin in the Argand plane."
+  },
+  {
+    "id": "0d45b0cb-4785-4c59-bf32-84706385d812",
+    "subject": "math",
+    "book": "math 11",
+    "page": 18,
+    "heading": "1.3.3 Operations on Complex Numbers in Polar Form",
+    "content": "Addition and Subtraction of Complex number in Polar form Let z₁ = r₁(cosθ₁ + isinθ₁) and z₂ = r₂(cosθ₂ + isinθ₂) be two complex numbers in polar form. The addition and subtraction of these numbers can be computed simply as z₁ + z₂ = r₁(cosθ₁ + isinθ₁) + r₂(cosθ₂ + isinθ₂) and z₁ − z₂ = r₁(cosθ₁ + isinθ₁) − r₂(cosθ₂ + isinθ₂) Multiplication of Complex number in Polar form Let z₁ = r₁(cosθ₁ + isinθ₁) and z₂ = r₂(cosθ₂ + isinθ₂) be two complex number in polar form. The product of these numbers can be derived by multiplying them directly and simplifying z₁ ⋅ z₂ = r₁(cosθ₁ + isinθ₁) ⋅ r₂(cosθ₂ + isinθ₂) z₁ ⋅ z₂ = r₁r₂ (cosθ₁ cosθ₂ + i cosθ₁ sinθ₂ + i sinθ₁ cosθ₂ + i² sinθ₁ sinθ₂) z₁ ⋅ z₂ = r₁r₂ [(cosθ₁ cosθ₂ − sinθ₁ sinθ₂) + i(cosθ₁ sinθ₂ + sinθ₁ cosθ₂)] ∴ i² = −1 z₁ ⋅ z₂ = r₁r₂ [cos(θ₁ + θ₂) + isin(θ₁ + θ₂)] (Using trigonometric identities) Thus, multiplying two complex numbers in polar form involves multiplying their moduli and summing their arguments i.e., arg(z₁⋅z₂) = arg(z₁) + arg(z₂)"
+  },
+  {
+    "id": "d00b9249-b217-4236-96ed-2290a3c5c37e",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 16,
+    "heading": "Solution Let z₁ = 5(cos(π/6) + isin(π/6)) and z₂ = 4(cos(3π/2) + isin(3π/2)).",
+    "content": "Here, r₁ = 5 and θ₁ = π/6, while r₂ = 4 and θ₂ = 3π/2 Substitute this value in the product formula z₁ ⋅ z₂ = r₁r₂ [cos(θ₁ + θ₂) + isin(θ₁ + θ₂)] = 5 x 4 [cos(π/6 + 3π/2) + isin(π/6 + 3π/2)] = 20 (cos(5π/3) + isin(5π/3)) Thus, the required product is 20 (cos(5π/3) + isin(5π/3))"
+  },
+  {
+    "id": "e27821da-401b-432f-8914-af51abc8c112",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 16,
+    "heading": "Do You Know?",
+    "content": "Electrode connected to detection and recording device. EEG (Normal alpha rhythm) Potential difference Time EEG (Abnormal) Potential difference Time In electroencephalography the potential differences created by the electrical activity of the brain are used for diagnosing abnormal behaviour."
+  },
+  {
+    "id": "a713a7ed-014d-4731-8ea9-9bd679169c6b",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 17,
+    "heading": "Electric Field as Potential Gradient",
+    "content": "In this section we will establish a relation between electric intensity and potential difference. As a special case, let us consider the situation shown in Fig. 12.21 (b). The electric field between the two charged plates is uniform, let its value be E. The potential difference between A and B is given by the equation V_B - V_A = W_AB / q_0 ... (12.27) where W_AB = Fd = - q_0Ed (the negative sign is needed because F must be applied opposite to q_0E so as to keep it in equilibrium). With this, Eq. 12.27 becomes V_B - V_A = -q_0Ed / q_0 = -Ed or E = -(V_B - V_A) / d = -ΔV / d ... (12.28) If the plates A & B are separated by infinitesimally small distance Δr, the Eq. 12.28 is modified as E = -ΔV / Δr ... (12.29) The quantity ΔV / Δr gives the maximum value of the rate of change of potential with distance because the charge has been moved along a field line along which the distance Δr between the two plates is minimum. It is known as potential gradient. Thus the electric intensity is equal to the negative of the gradient of potential. The negative sign indicates that the direction of E is along the decreasing potential. The unit of electric intensity from Eq. 12.29 is volt/metre which is equal to NC⁻¹ as shown below: 1 volt / metre = 1 joule/coulomb / metre = 1 newton x metre / metre x coulomb = 1 newton / coulomb"
+  },
+  {
+    "id": "2d4d23c3-5816-4b59-b801-ad498b4bf2ab",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 17,
+    "heading": "Electric Potential at a Point due to a Point Charge",
+    "content": "Let us derive an expression for the potential at a certain point in the field of a positive point charge q. This can be accomplished by bringing a unit positive charge from infinity to that point keeping the charge in equilibrium. The target can be achieved using Eq. 12.29 in the form ΔV = -E Δr, provided electric intensity E remains constant. However in this case E varies inversely as square of distance from the point charge, it no more remains constant so we use basic principles to compute the electric potential at a point. The field is radial as shown in Fig. 12.22. Let us take two points A and B, infinitesimally close to each other, so that E remains almost constant between them. The distance of points A and B from q are r_A and r_B respectively and distance of midpoint of space interval between A and B is r from q. Then according to Fig. 12.22, r_B = r_A + Δr (12.30) Δr = r_B - r_A (12.31) As r represents mid point of interval between A and B so r = (r_A + r_B) / 2 (12.32) The magnitude of electric intensity at this point is, E = (1 / (4πε_0)) * (q / r^2) (12.33) As the points A and B are very close then, as a first approximation, we can take the arithmetic mean to be equal to geometric mean which gives r_B / r = r / r_A Therefore, r^2 = r_A r_B (12.34) Thus, Eq.12.33 can be written as E = (1 / (4πε_0)) * (q / (r_A r_B)) (12.35) Now, if a unit positive charge is moved from B to A, the work done is equal to the potential difference between A and B, V_A - V_B = -E(r_A - r_B)"
+  },
+  {
+    "id": "74995e8c-f7a8-4bc6-b73e-f3a3403a5738",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 4,
+    "heading": "Do You Know?",
+    "content": "Fish and other sea creatures produce electric fields in a variety of ways. Sharks have special organs, called the ampullae of Lorenzini, that are very sensitive to electric field and can detect potential difference of the order of nanovolt and can locate their prey very precisely."
+  },
+  {
+    "id": "d61411c3-1b97-4ee0-b483-38d274c205dd",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 5,
+    "heading": "12.2 FIELDS OF FORCE",
+    "content": "Newton's universal gravitational law and Coulomb's law enable us to calculate the magnitude as well as the directions of the gravitational and electric forces, respectively. However one may question, (a) What are the origins of these forces? (b) How are these forces transmitted from one mass to another or from one charge to another? The answer to (a) is still unknown; the existence of these forces is accepted as it is. That is why they are called basic forces of nature. To describe the mechanism by which electric force is transmitted, Michael Faraday (1791-1867) introduced the concept of an electric field. According to his theory, it is the intrinsic property of nature that an electric field exists in the space around an electric charge. This electric field is considered to be a force field that exerts a force on other charges placed in that field. For example, a charge q produces an electric field in the space surrounding it. This"
+  },
+  {
+    "id": "a0cb5630-d38e-4a3a-8e71-576fb77e2452",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 5,
+    "heading": "Example 12.2",
+    "content": "field exists whether the other charges are present in space or not. However, the presence of field cannot be tested until another charge q₀ is brought into the field. Thus the field of charge q interacts with q₀ to produce an electrical force. The interaction between q and q₀ is accomplished in two steps: (a) the charge q produces a field and (b) the field interacts with charge q₀ to produce a force F on q₀. These two steps are illustrated in Fig. 12.4. In this figure the density of dots is proportional to the strength of the field at the various points. We may define electric field strength or electric field intensity E at any point in the field as E = F / q₀ (12.7) where F is the force experienced by a positive test charge q₀ placed at the point. The test charge q₀ has to be very small so that it may not distort the field which it has to measure. Since electric field intensity is force per unit charge, it is measured in newton per coulomb in SI units. It is a vector quantity and its direction is the same as that of the force F. The force experienced by a test charge q₀ placed in the field of a charge q in vacuum is given by Eq. (12.3). Eq. 12.7 can be used to evaluate electric intensity due to a point charge q at a point distant r from it. Place a positive test charge q₀ at this point. The Coulomb's force that this charge will experience due to q is F = (1 / 4πε₀) (qq₀ / r²) ř (12.8) where ř is a unit vector directed from the point charge q to the test point where q₀ has been placed, i.e., the point where the electric intensity is to be evaluated. By Eq. 12.7 E = F/q₀ = (1 / 4πε₀) (qq₀ / r²) ř (1 / q₀) = (1 / 4πε₀) (q / r²) ř (12.9) Fig. 12.4 (a) Dots surrounding the positive charge indicate the presence of the electric field. The density of the dots is proportional to the strength of the electric field at different points. (b) Interaction of the field with the charge q₀. Two positive point charges q₁ = 16.0 µC and q₂ = 4.0 µC are separated by a distance of 3.0 m, as shown in Fig. 12.5. Find the spot on the line joining the two charges where electric field is zero. Fig. 12.5"
+  },
+  {
+    "id": "b3cc1040-2ef3-4219-891d-4f572035b8aa",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 6,
+    "heading": "Solution",
+    "content": "Between the charges, the two field contribution has opposite directions, and electric field would be zero at a"
+  },
+  {
+    "id": "752898f8-550e-4b82-8a6e-fb947af57c04",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 7,
+    "heading": "12.3 ELECTRIC FIELD LINES",
+    "content": "A visual representation of the electric field can be obtained in terms of electric field lines; an idea proposed by Michael Faraday. Electric field lines can be thought of a \"map\" that provides information about the direction and strength of the electric field at various places. As electric field lines provide information about the electric force exerted on a charge, the lines are commonly called \"lines of force\". To introduce electric field lines, we place positive test charges each of magnitude q0 at different places but at equal distances from a positive charge +q as shown in the figure. Each test charge will experience a repulsive force, as indicated by arrows in Fig. 12.6(a). Therefore, the electric field created by the charge +q is directed radially outward. Fig. 12.6 (b) shows corresponding field lines which show the field direction. Fig. 12.7 shows the electric field lines in the vicinity of a negative charge -q. In this case the lines are directed radially \"inward\", because the force on a positive test charge is now of attraction, indicating the electric field points inward. Fig. 12.6 (a) A positive test charge +q, placed anywhere in the vicinity of a positive point charge +q, experiences a repulsive force directed radially outward. (b) the electric field lines are directed radially outward from the positive point charge +q. Fig. 12.7 The electric field lines are directed radially inward towards a negative point charge -q. Figures 12.6 and 12.7 represent two dimensional pictures of the field lines. However, electric field lines emerge from the charges in three dimensions, and an infinite number of lines could be drawn. The electric field lines \"map\" also provides information about"
+  },
+  {
+    "id": "d366ce2d-7801-47b0-b270-9c193b82e1bc",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 8,
+    "heading": "The number of lines per unit area passing perpendicularly through an area is proportional to the magnitude of the electric field",
+    "content": "The electric field lines are curved in case of two identical separated charges. Fig.12.8 shows the pattern of lines associated with two identical positive point charges of equal magnitude. It reveals that the lines in the region between two like charges seem to repel each other. The behaviour of two identical negatively charges will be exactly the same. The middle region shows the presence of a zero field spot or neutral zone. The Fig.12.9 shows the electric field pattern of two opposite charges of same magnitudes. The field lines start from positive charge and end on a negative charge. The electric field at points such as 1, 2, 3 is the resultant of fields created by the two charges at these points. The directions of the resultant intensities is given by the tangents drawn to the field lines at these points. In the regions where the field lines are parallel and equally spaced, the same number of lines pass per unit area and therefore, field is uniform on all points. Fig.12.10 shows the field lines between the plates of a parallel plate capacitor. The field is uniform in the middle region where field lines are equally spaced. We are now in a position to summarize the properties of electric field lines. 1) Electric field lines originate from positive charges and end on negative charges. 2) The tangent to a field line at any point gives the direction of the electric field at that point. 3) The lines are closer where the field is strong and the lines are farther apart where the field is weak. 4) No two lines cross each other. This is because E has only one direction at any given point. If the lines cross, E could have more than one direction."
+  },
+  {
+    "id": "3cef5233-3e4b-435c-8362-78feb695f043",
+    "subject": "physics",
+    "book": "physics 12",
+    "page": 9,
+    "heading": "(i) Xerography (Photocopier)",
+    "content": "Fig.12.11 illustrates a photocopy machine. The copying Fig. 12.11 The basics of photocopying. The lamp transfers an image of the page to the drum, which leaves a static charge. The drum collects toner dust and transfers it to the paper. The toner is melted onto the page. process is called xerography, from the Greek word \"xeros\" and \"graphos\", meaning \"dry writing\". The heart of machine is a drum which is an aluminium cylinder coated with a layer of selenium. Aluminium is an excellent conductor. On the other hand, selenium is an insulator in the dark and becomes a conductor when exposed to light; it is a photoconductor. As a result, if a positive charge is sprinkled over the selenium it will remain there as long as it remains in dark. If the drum is exposed to light, the electrons from aluminium pass through the conducting selenium and neutralize the positive charge. If the drum is exposed to an image of the document to be copied, the dark and light areas of the document produce corresponding areas on the drum. The dark areas retain their positive charge, but light areas become conducting, lose their positive charge and become neutral. In this way, a positive charge image of the document remains on the selenium surface. Then a special dry, black powder called \"toner\" is given a negative charge and spread over the drum, where it sticks to the positive charged areas. The toner from the drum is transferred on to a sheet of paper on which the document is to be copied. Heated pressure This computer image shows the electric field lines generated by the fish at the top of the picture. Through the electric field, the presence of other fish can be detected, such as the one silhouetted at the bottom."
+  }
+]

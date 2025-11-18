@@ -1,0 +1,134 @@
+[
+  {
+    "id": "137ed8bf-bcf0-49ba-b412-e1449a82a0bc",
+    "subject": "math",
+    "book": "math 11",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "1.4 Polar Coordinates System",
+    "content": "Polar coordinates are often more convenient than Cartesian coordinates in situations involving circular or rotational symmetry, or when a problem depends on distance from a fixed point and angle relative to a reference direction. Just as the Cartesian coordinate system uses an ordered pair (x, y) to describe the position of a point, the polar coordinate system determines the position of a point using a directed distance r from a fixed origin O (called the pole) and an angle θ that the line connecting the origin to the point makes with the polar axis (typically aligned with the positive x-axis). In polar coordinate system the location of a point P can be described by polar coordinates in the form (r, θ), where r and θ are real numbers. While r is typically considered non-negative (r ≥ 0), it is also possible for r to be negative (r < 0). The value of r changes depending on its sign, and this affects the position of the point in the plane. When r > 0, the angle θ is the measure of any angle in standard position whose terminal side lies along the line connecting the origin to the point P, measured from the polar axis (positive x-axis). For example, the polar coordinates (4, π/4) represent a point 5 units away from pole at an angle of π/4 radians. When r < 0, the angle θ is the measure of any angle in standard position whose terminal side lies along the line connecting the origin to the point Q, but the point Q is located |r| units in the opposite direction (i.e., θ + π) from the polar axis (positive x-axis). For example, the polar coordinates (-5, π/4) represents a point 5 units away from the pole, but in the direction of π + π/4 = 5π/4 radians. Note (-5, π/4) and (5, 5π/4) represent the same point in the plane."
+  },
+  {
+    "id": "a0777038-dac9-43e5-aa5d-6e34bedee0c2",
+    "subject": "math",
+    "book": "math 11",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "1.4.1 The Polar Form of a Complex Number",
+    "content": "Consider the adjoining diagram representing the complex number z = x + iy. From the diagram, we see that x = r cosθ and y = r sinθ, where r = |z| is modulus and θ is called an argument of z. Hence x + iy = r cosθ + i r sinθ = r(cosθ + i sinθ) ...............(1) where r = |z| = √(x² + y²) and θ = tan⁻¹ (y/x) Equation (1) is called the polar form of the complex number z. Example 12 Express the complex number 1 + i√3 in polar form. Solution Step-I: Put r cos θ = 1 and r sin θ = √3 Step-II: r² = (1)² + (√3)² = 1+3 = 4 ⇒ r = 2 Step-III: θ = tan⁻¹ (√3/1) = tan⁻¹ √3 = 60° Thus 1 + i√3 = 2 cos 60° + i2 sin 60° Note • If x=0, y>0 then θ = 90°. • If x=0, y<0 then θ = -90°. • If x>0, y=0 then θ is undefined. • If y=0, x>0 then θ = 0°. • If y=0, x<0 then θ = 180°. Principal Argument: The principal argument θ of a complex number z = a + bi is the angle between the positive real axis and the line joining (a, b) to the origin in the Argand plane. Arg z = θ = tan⁻¹ (b/a) (a ≠ 0) It is denoted by Arg. It is a single, specific value of the argument, typically chosen within a standard range: Arg z ∈ (−π, π]."
+  },
+  {
+    "id": "bf6f25e4-81a4-4e97-aa2f-da09ba4db0eb",
+    "subject": "math",
+    "book": "math 11",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "1.3.3 Operations on Complex Numbers in Polar Form",
+    "content": "Addition and Subtraction of Complex Number in Polar Form Let z₁ = r₁(cosθ₁ + i sinθ₁) and z₂ = r₂(cosθ₂ + i sinθ₂) be two complex numbers in polar form. The addition and subtraction of these numbers can be computed simply as z₁ + z₂ = (r₁ cosθ₁ + r₂ cosθ₂) + i(r₁ sinθ₁ + r₂ sinθ₂) z₁ - z₂ = (r₁ cosθ₁ - r₂ cosθ₂) + i(r₁ sinθ₁ - r₂ sinθ₂) Multiplication of Complex Number in Polar Form Let z₁ = r₁(cosθ₁ + i sinθ₁) and z₂ = r₂(cosθ₂ + i sinθ₂) be two complex number in polar form. The product of these numbers can be derived by multiplying them directly and simplifying. z₁·z₂ = r₁(cosθ₁ + i sinθ₁)·r₂(cosθ₂ + i sinθ₂) z₁·z₂ = r₁r₂[(cosθ₁ cosθ₂ - sinθ₁ sinθ₂) + i(cosθ₁ sinθ₂ + sinθ₁ cosθ₂)] z₁·z₂ = r₁r₂[cos(θ₁ + θ₂) + i sin(θ₁ + θ₂)] (Using trigonometric identities) Thus, multiplying two complex numbers in polar form involves multiplying their moduli and summing their arguments i.e., Arg (z₁·z₂) = Arg (z₁) + Arg (z₂). Example 13 Find the product of 5(cos (π/6) + i sin (π/6)) and 4(cos (3π/2) + i sin (3π/2)) Solution Let z₁ = 5(cos (π/6) + i sin (π/6)) and z₂ = 4(cos (3π/2) + i sin (3π/2)) Here, r₁ = 5 and θ₁ = π/6 while r₂ = 4 and θ₂ = 3π/2 Substitute this value in the product formula z₁·z₂ = r₁·r₂ [cos(θ₁ + θ₂) + i sin(θ₁ + θ₂)] = 5×4 [cos (π/6 + 3π/2) + i sin (π/6 + 3π/2)] = 20 [cos (π/6 + 9π/6) + i sin (π/6 + 9π/6)] = 20 [cos (10π/6) + i sin (10π/6)] = 20 [cos (5π/3) + i sin (5π/3)] Thus, the required product is 20 (cos (5π/3) + i sin (5π/3))"
+  },
+  {
+    "id": "241463c7-d28e-4707-888d-fbf66a5bc608",
+    "subject": "physics",
+    "book": "physics 12",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "UNSPECIFIED_HEADING",
+    "content": "In an electric field that the electric potential at any point in an electric field is equal to work done in bringing a unit positive charge from infinity to that point keeping it in equilibrium. It is to be noted that potential at a point is still potential difference between the potential at that point and potential at infinity. Both potential and potential differences are scalar quantities because both W and q0 are scalars."
+  },
+  {
+    "id": "0047fd6a-046e-4bff-82c4-d44e2b3da077",
+    "subject": "physics",
+    "book": "physics 12",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "Do You Know?",
+    "content": "Electrodes connected to detection and recording device. EEG (Normal alpha rhythm) Potential difference Time EEG (Abnormal) Potential difference Time In electroencephalography the potential difference across the electrical activity of the brain are used for diagnosing abnormal behaviour."
+  },
+  {
+    "id": "027deaa5-3f89-4a03-baed-5d44e89f0778",
+    "subject": "physics",
+    "book": "physics 12",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "Electric Field as Potential Gradient",
+    "content": "In this section we will establish a relation between electric intensity and potential difference. As a special case, let us consider the situation shown in Fig. 12.21 (b). The electric field between the two charged plates is uniform, let its value be E. The potential difference between A and B is given by the equation V_B - V_A = W_AB / q_0 (12.27) where W_AB = Fd = - q_0Ed (the negative sign is needed because F must be applied opposite to q_0E so as to keep it in equilibrium). With this, Eq. 12.27 becomes V_B - V_A = -q_0Ed / q_0 = -Ed or E = -(V_B - V_A) / d = -ΔV / d (12.28) If the plates A & B are separated by infinitesimally small distance Δr, the Eq. 12.28 is modified as E = -ΔV / Δr (12.29) The quantity ΔV / Δr gives the maximum value of the rate of change of potential with distance because the charge has been moved along a field line along which the distance Δr between the two plates is minimum. It is known as potential gradient. Thus the electric intensity is equal to the negative of the gradient of potential. The negative sign indicates that the direction of E is along the decreasing potential. The unit of electric intensity from Eq. 12.29 is volt/metre which is equal to NC⁻¹ as shown below: 1 volt / metre = joule/coulomb / metre = newton x metre / metre = newton / coulomb"
+  },
+  {
+    "id": "c15c6079-5903-4ddf-ab15-cef836ef7628",
+    "subject": "physics",
+    "book": "physics 12",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "Electric Potential at a Point due to a Point Charge",
+    "content": "Let us derive an expression for the potential at a certain point in the field of a positive point charge q. This can be accomplished by bringing a unit positive charge from infinity to that point keeping the charge in equilibrium. The target can be achieved using Eq. 12.24 in the form ΔV = -E Δr, provided electric intensity E remains constant. However, in this case E varies inversely as square of distance from the point charge. It no more remains constant so we use basic principles to compute the electric potential at a point. The field is radial as shown in Fig. 12.22. Let us take two points A and B, infinitesimally close to each other, so that E remains almost constant between them. The distance of points A and B from q are r_A and r_B respectively and distance of midpoint of space interval between A and B is r from q. Then according to Fig. 12.22, r_B = r_A + Δr Δr = r_B - r_A (12.30) As r represents mid point of interval between A and B so r = r_A + r_B / 2 The magnitude of electric intensity at this point is, E = 1 / 4πε₀ * q / r² (12.33) As the points A and B are very close then, as a first approximation, we can take the arithmetic mean to be equal o geometric mean which gives r² = r_A r_B Therefore, r² = r_A r_B (12.34) Thus, Eq. 12.33 can be written as E = 1 / 4πε₀ * q / r_A r_B (12.35) Now, if a unit positive charge is moved from B to A, the work lone is equal to the potential difference between A and B, V_A - V_B = -E (r_A - r_B)"
+  },
+  {
+    "id": "5459c524-205c-4edb-bac4-64e58d47297c",
+    "subject": "physics",
+    "book": "physics 12",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "Do You Know?",
+    "content": "Fish and other sea creatures produce electric fields in a variety of ways. Some, like sharks, possess special organs, the ampullae of Lorenzini, that are very sensitive and allow them to detect potential difference of the magnitude 5 nV and can locate their prey very precisely."
+  },
+  {
+    "id": "39f70288-69c3-4c63-b54c-f5345d488682",
+    "subject": "physics",
+    "book": "physics 12",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "UNSPECIFIED_HEADING",
+    "content": "V_A - V_B = -E (r_A - r_B) (12.36) Substituting value of E from Eq. 12.35, V_A - V_B = 1 / 4πε₀ * q / r_A r_B * (r_B - r_A) (12.37) V_A - V_B = q / 4πε₀ * (1 / r_A - 1 / r_B) (12.38) To calculate absolute potential or potential at A, point B is assumed to be infinity point so that V_B = 0 and hence r_B = ∞ V_A - 0 = q / 4πε₀ * (1 / r_A - 1 / ∞) This gives, V_A = q / 4πε₀ * 1 / r_A (12.39) The general expression for electric potential V_r at a distance r from q is, V_r = 1 / 4πε₀ * q / r (12.40) Example 12.3: Two opposite point charges, each of magnitude q are separated by a distance 2d. What, is the electric potential at a point P mid-way between them? Solution: V' = 1 / 4πε₀ * q / d & V'' = 1 / 4πε₀ * q / d V = V' + V'' = 1 / 4πε₀ * q / d + 1 / 4πε₀ * q / d = 0 So potential at P due to opposite charges is zero."
+  },
+  {
+    "id": "cbbd21a9-a564-46bb-a021-dd427af721d6",
+    "subject": "physics",
+    "book": "physics 12",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "Do You Know?",
+    "content": "The electrical activity of the retina of the eye and the changes in potential differences used in electroretinography. ERG (Normal) Potential difference Time ERG (Abnormal) Potential difference Time"
+  },
+  {
+    "id": "3cf282f6-6b34-42cc-8127-3f0980948084",
+    "subject": "physics",
+    "book": "physics 12",
+    "pages": [
+      17,
+      18,
+      19
+    ],
+    "heading": "12.10 ELECTRON VOLT",
+    "content": "Referring Fig. 12.21, we know that when a particle of charge q moves from point A with potential V_A to a point B with potential V_B keeping electrostatic equilibrium, the change in potential energy ΔU of particle is, ΔU = q (V_B - V_A) = qΔV (12.41) If no external force acts on the charge to maintain equilibrium, this change in K.E. appears in the form of change in K.E. Suppose charge carried by the particle is q = e = 1.6 x 10⁻¹⁹ C."
+  }
+]

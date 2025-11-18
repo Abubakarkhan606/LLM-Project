@@ -1,0 +1,218 @@
+[
+  {
+    "id": "5cabef0e-0891-4703-8191-7c349bb97f8b",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch1",
+    "heading": "INTRODUCTION",
+    "content": "Complex numbers are an extension of the real numbers designed to solve equations that have no solutions within the realm of real numbers. The history of mathematics shows that man has been developing and enlarging his concept of number according to the saying that \"Necessity is the mother of invention\". In the remote past they started with the set of counting numbers and invented, by stages, the negative numbers, rational numbers, irrational numbers etc. Since square of a positive as well as negative number is a positive number, the square root of a negative number does not exist in the realm of real numbers. Therefore, square roots of negative numbers were given no attention for centuries together. However, recently, properties of numbers involving square roots of negative numbers have also been discussed in detail and such numbers have been found useful and have been applied in many branches of pure, applied, financial and computational mathematics."
+  },
+  {
+    "id": "723247af-bbf7-4739-9000-11e5874bd00c",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch1",
+    "heading": "1.1 Complex Numbers",
+    "content": "The numbers of the form z=a+ib, where a,b∈R and i=√-1, are called complex numbers. For example, 3+4i, 5/7-2i etc. are complex numbers and the set of all complex numbers is denoted by C."
+  },
+  {
+    "id": "df556fb7-2211-4336-b1f1-abbb9dc8fd38",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch1",
+    "heading": "1.1.1 Recognition of Real and Imaginary Parts",
+    "content": "Let us start with considering the following equation: x²+1=0 => x²=-1 => x=±√-1 √-1 does not belong to the set of real numbers. We, therefore, for convenience call it imaginary number and denote it by i (read as iota). In the complex number z=a+ib, a is called real part and b is called Imaginary part of the complex number. For convenient, real part is denoted by Re z and imaginary part by Im z of a complex number z. For example, if z=3+41, then Re z = 3 and Im z = 4. The product of a non-zero real number and i is also an imaginary number. For example, 2i,-3i, √5i, -11/2i are all imaginary numbers."
+  },
+  {
+    "id": "11533c3e-9721-437c-841d-8d41b44e8b0e",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch1",
+    "heading": "Conjugate of Complex Numbers:",
+    "content": "Let z = a+ib be a complex number, then a- ib is called the complex conjugate of a + ib. It is denoted by z. Thus 5-4i is complex conjugate of 5 + 4i and-2-31 is complex conjugate of-2+31. Note A real number is self-conjugate."
+  },
+  {
+    "id": "f918b0d2-cfb9-40a4-b263-2e341a1469c2",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch1",
+    "heading": "1.1.2 Operations on Complex Numbers",
+    "content": "With a view to develop algebra of complex numbers, we state a few definitions. The symbols a, b, c, d, k, where used, represent real numbers. (i) Addition: (a+b)+(c+id)=(a+c)+i(b+d) (ii) k(a+ib)=ka+ikb (iii) Subtraction: (a+b)(c+id) = (a+b)+[-(c+id)] =a+ib+(-c-id)=(a-c)+i(b-d) (iv) Multiplication: (a+b)(c+id)=ac+iad+ibe + ibd(ac-bd)+i(ad+bc)"
+  },
+  {
+    "id": "96bfac26-f44e-44ab-9fc2-43df7496df61",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch1",
+    "heading": "1.1.3 Complex Numbers as Ordered Pairs of Real Numbers",
+    "content": "We can define complex numbers also by using ordered pairs. Let C be the set of ordered pairs belonging to Rx R which are subject to the following properties: (i) (a, b) = (c, d) a-cob-d (ii) (a, b) + (c, d) = (a+c, b+d) (iii) (a, b)(c, d) = (ac-bd, ad+bc) (iv) If k is any real number, then k(a,b)= (ka,kb) Then C is called the set of complex numbers. It is easy to see that (a, b)-(c, d)(a-c,b-d) Properties (i), (ii) and (iii) respectively define equality, sum and product of two complex numbers. Property (iv) defines the product of a real number and a complex number."
+  },
+  {
+    "id": "3325e8ec-5801-43ae-975d-c88a3ea88632",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch1",
+    "heading": "Example 1",
+    "content": "Find the sum, difference and product of the complex numbers (8, 9) and (5,-6) Solution Sum(8+5,9-6)=(13,3) Difference = (8-5,9-(-6))=(3, 15) Product (8-5-9(-6), 8(-6) +9.5) =(40+54,-48+45)=(94,-3)"
+  },
+  {
+    "id": "674f0788-f0b4-4fc0-853b-49a00fcc8b79",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch1",
+    "heading": "1.1.4 Properties of the Fundamental Operations on Complex Numbers",
+    "content": "It can be easily verified that the set C satisfies all the field axioms i.e., it possesses the properties of real numbers. By way of explanation of some points we observe as follows: (i) The additive identity in C is (0, 0). (ii) Every complex number (a, b) has the additive inverse (-a, -b) i.e., (a, b)+(-a, -b) = (0, 0) (iii) The multiplicative identity is (1, 0) i.e., (a, b) (1, 0) = (a·1-b·0, b·1+a·0) = (a, b) = (1, 0)·(a, b) (iv) Every non-zero complex number (i.e., number not equal to (0,0)} has a multiplicative inverse. The multiplicative inverse of (a, b) is (a, b) = = (1, 0), the identity element =(ab)"
+  },
+  {
+    "id": "2daaf1c5-6080-41ae-8ebc-a24ca1222cfd",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch1",
+    "heading": "Note",
+    "content": "The set C of complex numbers does not satisfy the order axioms. In fact, there is no sense in saying that one complex number is greater or less than the other. (v) (a, b) [(c, d) ± (e,f)] = (a, b)(c, d) ± (a, b)(e,f)"
+  },
+  {
+    "id": "4defc9e5-8bc9-48d2-b47e-b4f3eb03d455",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch1",
+    "heading": "Example 2",
+    "content": "If z₁ =(4, 2) and z₂ =(3,−1), then find Solution Given z₁ =(4, 2), z₂ =(3,−1) Now, == Multiply the numerator and denominator by the complex conjugate of z₂ =3-1. = = Thus, ==1+i"
+  },
+  {
+    "id": "12c0dfda-e888-463f-844e-6215b4ac4224",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch2",
+    "heading": "INTRODUCTION",
+    "content": "The ancient Greeks knew the concepts of area, volume, centroids etc. which are related to integral calculus. Later on, in the seventeenth century, Sir Isaac Newton, an English mathematician (1642 1727) and Gottfried Whilhe G. W. Leibniz, a German mathematician, (1646-1716) considered the problem of instantaneous rates of change. They reached independently to the invention of differential calculus. After the development of calculus, mathematics became a powerful tool for dealing with rates of change and describing the physical universe."
+  },
+  {
+    "id": "65dcda84-cb20-416f-b91d-b511237cf9e2",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch2",
+    "heading": "13.1 Tangent to a Curve at a Point",
+    "content": "Let P(x, f(x)) and Q(x + 8x, f(x + 8x)) be two points on arc AB of graph of f f defined by the equation y = f(x) as shown in Figure 13.1. Where &x is the increment in the value of x (read as delta x) The line PQ is secant of the curve and slope of secant line passing through P(x, f(x)) and Q(x + 8x, f(x+dx)) is: msec = RQ PR = f(x+dx)-f(x) δx (1) Where Moc is slope of the secant line. Revolving the secant line PQ towards P, some of its successive positions PQ, PQ2, PQ3, ... are shown in the Figure 13.2. Points Q(i=1, 2, 3, ...} are getting closer and closer to the point P and PR are approaching zero. In other words, as ox 0, the point Q approaches P, and the secant line becomes the tangent line. The revolving secant line becomes the tangent line PT at P while äx"
+  },
+  {
+    "id": "102075e3-e5f0-4fc6-b826-5c24d3e0d942",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch2",
+    "heading": "Unit 13 Differentiation",
+    "content": "approaches zero, that is, m = Lim f(x+dx)-f(x) 0 δχ (2) where m denotes the slope of tangent line. We see that m is the limit of m as Q approaches P along the curve y=f(x)."
+  },
+  {
+    "id": "97275875-79ae-413f-81b0-f80d18b09f82",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch2",
+    "heading": "Example 1",
+    "content": "Find the gradient and an equation of tangent line to the graph of f(x)=x²-2 at the point P(-1, -1). Solution To find the gradient or slope of the tangent line at point (-1,-1), put x = -1 in equation (2) m = Lim f(-1+)-f(-1) 0 δε = Lim (-1+8x)²-2-((-1)²-2) 0 δχ = Lim 1-28x+x²-2-(1-2) δχ = Lim 1-28x+8x²-2+1 = Lim -28x+8x² 0 δχ δχ = Lim x(-2+x) = Lim (-2+8x)=-2 8x Now to find the equation of tangent line we use the point slope form of equation of line with slope = -2 and point (-1, -1) y-(-1)=-2(x-(-1)) ⇒y+1=-2x-2 or y=-2x-3, which is the required equation of tangent line. The graph of fand tangent line are shown in the above figure."
+  },
+  {
+    "id": "567e6930-efc7-47d8-b1aa-0f074ba28037",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch2",
+    "heading": "13.2 Derivative as the Limit of a Difference Quotient",
+    "content": "Let ƒ be a real valued function continuous in the interval (x, x,) CD, (domain off), then difference quotient f(x)-f(x) -x (1) represents the average rate of change in the value off with respect to the change x-x in the value of independent variable x."
+  },
+  {
+    "id": "f7fe8f13-cd1c-4b01-a976-5bab9a398606",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch2",
+    "heading": "Ifx, approaches to x, then Lim f(x)-f(x)",
+    "content": "provided this limit exists, is called the instantaneous rate of change off with respect to x and is written as f'(x). If x=x+8x i.e., x₁-x=&x, then the expression (i) can be expressed as and f(x+dx)-f(x) &x Lim f(x+dx)-f(x) Xx0 δε (ii) (ii) provided the limit exist, is defined to be the derivative of f (or differential coefficient off) with respect to x and is denoted by f'(x) (read as “f-prime of x”). The domain of f' consists of all x for which the limit exists. If xe D, and f'(x) exists, then fis said to be differentiable at x. The process of finding f'is called differentiation."
+  },
+  {
+    "id": "669dd646-dd66-403d-892e-a75cda0e7250",
+    "subject": "math",
+    "book": "math 11",
+    "chapter": "ch2",
+    "heading": "13.2.1 Derivative as the Rate of Change of Velocity",
+    "content": "The rate of change is a fundamental concept in describing the motion of an object moving in a straight line. In physics, this is typically analyzed using position, velocity, and acceleration, which are all related through derivatives (rates of change). The position versus time graph provides a simple interpretation of the average velocity over a given time interval. Suppose a particle moves in a straight line and its position at time t is given by the function s(t). The average velocity over the interval from 1 to ti denoted by vang is defined as: Vavg= s(t)-s(t) t-t (i) Equation (i) also represents the slope of secant line passing through the points (t,s(t)) and (t,s(t)). If the interval t₁ - t is not small, this average velocity does not accurately represent the rate of change at time t. To illustrate this, consider a particle whose position at time t (in seconds) is given by a function s(t) =t2+t in metres. The average rate of change over various time intervals"
+  },
+  {
+    "id": "75ad9872-3ec5-4935-8b66-e227b3a11a7a",
+    "subject": "physics",
+    "book": "physics 12",
+    "chapter": "ch1",
+    "heading": "Learning Objectives",
+    "content": "At the end of this chapter the students will be able to: 1. Describe forward and reserve biasing of a p-n junction. 2. Understand half and full wave rectification. 3. Know the uses of light emitting diode, photo diode and photo voltaic cell. 4. Describe the operation of transistor. 5. Know current equation and solve related problems. 6. Understand the use of transistors as an amplifier and a switch. 7. Understand operational amplifier and its characteristics. 8. Know the applications of an operational amplifier as inverting and non-inverting amplifier using virtual ground concept. 9. Understand the use of an operational amplifier as a comparator e.g., night switch. 10. Understand the function of each of the following logic gates: AND, NOT, OR and NAND gates and represent their functions by means of truth tables (limited to a maximum of two inputs). 11. Describe how to combine different gates to form XOR and XNOR gates. 12. Understand combinations of logic gates to perform control functions. he huge advances in electronics over the recent past are due to discovery and use of semi-conductors. Silicon is one of the most commonly used semi-conductors, and is the basic material from which highly sophisticated integrated circuits known as 'chips' are made. The use of chips in analogue as well as in digital electronics is described in the form of the black boxes. This chapter is based on the preliminary concepts introduced in the secondary school physics course."
+  },
+  {
+    "id": "26bcc317-69f1-45ae-a167-9b167a990db8",
+    "subject": "physics",
+    "book": "physics 12",
+    "chapter": "ch1",
+    "heading": "18.1 BRIEF REVIEW OF p-n JUNCTION AND ITS CHARACTERISTICS",
+    "content": "Ap-n junction is formed when a crystal of germanium or silicon is grown in such a way that its one half is doped with a trivalent impurity and the other half with a pentavalent impurity. One of the most important building blocks of electronic devices is the p-n junction. Its n-region contains free electrons as majority charge carriers and p-region contains holes as majority charge carriers. Just after the formation of the junction, the free electrons in the n-region, because of their random motion, diffuse into the p-region. As a result of this diffusion, a région is formed around the junction in which \"charge carriers are not present. This region is known as depletion region (Fig. 18.1 a). In this figure, blue dots represent the free electrons and the small circles show the holes whereas the circles with + and signs show the positive and negative ions which constitute the depletion region. Due to charge on these ions a potential difference develops across the depletion region (Fig.18.1 b). Its value is 0.7 V in case of silicon and 0.3 V in case of germanium. This potential difference, called potential barrier, stops further diffusion of electrons into the p-region."
+  },
+  {
+    "id": "7962e453-c44c-48e2-acf1-bf1d17db47fd",
+    "subject": "physics",
+    "book": "physics 12",
+    "chapter": "ch1",
+    "heading": "Forward Biased p-n Junction",
+    "content": "When an external potential difference is applied across a p-n junction such that p-side is positive and n-side is negative, then this external potential difference supplies energy to free electrons in the n-region and to holes in p-region. When this energy is sufficient to overcome the potential barrier, a current of the order of a few miliamperes begins to flow across the p-n junction. In this state the p-n junction is said to be forward biased (Fig. 18.2 a). The variation of current through the junction with the bias voltage can be studied by the circuit shown in Fig. 18.2 (b). The value of current for different values of bias voltage is noted and a current-bías voltage graph is plotted. Fig. 18.3 shows the graph for a typical low power silicon diode. As shown in Fig.18.3, if forward bias voltage is increased by AV,, the current increases by A/,. The ratio AV,/AI, is known as forward resistance of the p-n junction, i.e., AV r== ΔΙ (18.1) It is the resistance offered by the p-n junction when it is conducting. The value of r, is only a few ohms."
+  },
+  {
+    "id": "d921a7bf-74c4-4689-952f-7e5a3c5adbab",
+    "subject": "physics",
+    "book": "physics 12",
+    "chapter": "ch1",
+    "heading": "Reverse Biased p-n Junction",
+    "content": "When the external source of voltage is applied across a p-n junction such that its positive terminal is connected to n- region and its negative terminal to p-region, the p-n junction is said to be reverse biased (Fig. 18.4). In this situation no current flows due to the majority charge carries. However a very small current, of the order of few microamperes flows across the junction due to flow of minority charge carriers (Fig. 18.4). It is known as reverse current or leakage current. The variation of reverse current with the applied bias voltage can be studied by the circuit shown in Fig.18.5. Fig.18.6 shows the reverse characteristic for the p-n junction. It can be seen that as the reverse voltage is increased from 0, the reverse current quickly rises to its saturation value 1. As the reverse voltage is further increased, the reverse current remains almost constant. Here the resistance offered by the diode is very high - of the order of several mega ohms. As the reverse voltage is increased, the kinetic energy of the minority charge carriers with which they cross the depletion region also increases till it is sufficient to break a covalent bond. As the covalent bond breaks, more electron-hole pairs are created. Thus, minority charge carriers begin to multiply due to which the reverse current begin to increase till a point is reached when the junction breaks down and reverse current rises sharply (Fig. 18.6). After breakdown the reverse current will rise to very high value which will damage the junction. P-n junction is also known as a semi-conductor diode whose symbolic representation is given in Fig. 18.7. The arrow head represents the p-region and is known as anode. The vertical line represents the n-region and is known as cathode. The current flows in the direction of arrow when the diode is forward biased."
+  },
+  {
+    "id": "116841d0-b429-4beb-9bca-2d34bbdba085",
+    "subject": "physics",
+    "book": "physics 12",
+    "chapter": "ch1",
+    "heading": "18.2 RECTIFICATION",
+    "content": "Conversion of alternating current into direct current is called rectification. Semi-conductor diodes are extensively used for this purpose. There are two very common types of rectification. (i) Half-wave rectification and (ii) Full-wave rectification"
+  },
+  {
+    "id": "48f7fa12-ca7f-4e11-85e7-34620c3a7c5c",
+    "subject": "physics",
+    "book": "physics 12",
+    "chapter": "ch1",
+    "heading": "Half-Wave Rectification",
+    "content": "A half-wave rectification is shown in Fig. 18.8 where an alternating voltage of period T called input voltage is applied to a diode D which is connected in series with a load resistance R. In this method only one half of alternating current cycle is converted into direct current. During the positive half cycle of the input alternating voltage i.e., during the interval 0 → 7/2, the diode D is forward biased, so it offers a very low resistance and current flows through R. The flow of current through R causes a potential drop across it which varies in accordance with the alternating input (Fig. 18.8 c). During the negative half cycle i.e., during the period T/2→ T, the diode is reverse biased. Now it offers a very high resistance, so practically no current flows through R and potential drop across it is almost zero (Fig. 18.8 c). The same events repeat during the next cycle and so on. The current through R flows in only one direction which means it is a direct current. However, this current flows in pulses (Fig. 18.8 c). The"
+  },
+  {
+    "id": "9e098e39-e913-4018-8a77-b8b9a5825957",
+    "subject": "physics",
+    "book": "physics 12",
+    "chapter": "ch2",
+    "heading": "Learning Objectives",
+    "content": "At the end of this chapter the students will be able to: 1. Appreciate that a force might act on a current carrying conductor placed in a magnetic field. 2. Define magnetic flux density and the tesla. 3. Derive and use the equation F = BIL sine with directions. 4. Understand how the force on a current carrying conductor can be used to measure the magnetic flux density of a magnetic field using a current balance. 5. Describe and sketch flux patterns due to a long straight wire. 6. Define magnetic flux and the weber. 7. Derive and use the relation Q = B.A. 8. Understand and describe Ampere's law. 9. Appreciate the use of Ampere's law to find magnetic flux density inside a solenoid. 10. Appreciate that there acts a force on a charged particle when it moves in a uniform magnetic field and in electric field. 11. Describe the deflection of beams of charged particles moving in a uniform magnetic field. 12. Understand and describe method to measure e/m. 13. Know the basic principle of cathode ray oscilloscope and appreciate its use. 14. Derive the expression of torque due to couple acting on a coil. 15. Know the principle, construction and working of a galvanometer. 16. Know how a galvanometer is converted into a voltmeter and an ammeter. 17. Describe and appreciate the use of AVO meter/multimeter. 18. Read through analogue scale and digital display on electrical meters. Electric current generates magnetic field. At the same time, a changing magnetic field produces electric current. This interplay of electricity and magnetism is widely used in a number of electrical devices and appliances in modern age technology."
+  },
+  {
+    "id": "c72a94ce-9cd6-4968-942f-98d66f5cc162",
+    "subject": "physics",
+    "book": "physics 12",
+    "chapter": "ch2",
+    "heading": "14.1 MAGNETIC FIELD DUE TO CURRENT IN A LONG STRAIGHT WIRE",
+    "content": "Take a straight, thick copper wire and pass it vertically through a hole in a horizontal piece of cardboard. Place small compass needles on the cardboard along a circle with the centre at the wire. All the compass needles will point in the direction of N - S. Now pass a heavy current through the wire. It will be seen that the needles will rotate and will set themselves tangential to the circle (Fig. 14.1 a). On reversing the direction of current, the direction of needles is also reversed. As the current through the wire is stopped, all the needles again point along the N - S direction. Following conclusions can be drawn from the above mentioned experiment: (i) A magnetic field is set up in the region surrounding a current carrying wire. (ii) The lines of force are circular and their direction depends upon the direction of current. (iii) The magnetic field lasts only as long as the current is flowing through the wire. The direction of the lines of force can be found by a rule concluded directly from the above experiment which is stated as follows: If the wire is grasped in fist of right hand with the thumb pointing in the direction of the current, the fingers of the hand will circle the wire in the direction of the magnetic field. This is known as right hand rule and is illustrated in Fig. 14.1 (b)."
+  },
+  {
+    "id": "1d7c1c38-4ff8-45ce-b377-a05c0a01ee2d",
+    "subject": "physics",
+    "book": "physics 12",
+    "chapter": "ch2",
+    "heading": "14.2 FORCE ON A CURRENT CARRYING CONDUCTOR IN A UNIFORM MAGNETIC FIELD",
+    "content": "We have seen that a current carrying conductor sets up its own magnetic field. If such a conductor is placed in an external magnetic field, the magnetic field of the conductor will interact with the external magnetic field, as a result of which the conductor may experience a force. To demonstrate"
+  },
+  {
+    "id": "574f4ac1-eaeb-40fd-9ea9-19d24bad3eb2",
+    "subject": "physics",
+    "book": "physics 12",
+    "chapter": "ch2",
+    "heading": "Do You Know?",
+    "content": "If the middle finger of the right hand points in the direction of the magnetic field, the thumb in the direction of current, the force on the conductor will be normal to the palm towards the reader. this effect, consider a rod of copper, capable of moving on a pair of copper rails. The whole arrangement is placed in between the pole pieces of a horseshoe magnet so that the copper rod is subjected to a magnetic field directed vertically upwards (Fig. 14.2). conduction rails When a current is passed through the copper rod from a battery, the rod moves on the rails. The relative directions of the current, magnetic field and the motion of the conductor are shown in Fig. 14.3. It can be seen that the force on a conductor is always at right angles to the plane which contains the rod and the direction of the magnetic field. The magnitude of the force depends upon the following factors: (i) The force Fis directly proportional to sing where a is the angle between the conductor and the field. From this, it follows that the force is zero if the rod is placed parallel to the field and is maximum when the conductor is placed at right angles to the field. Fox sina (ii) The force F is directly proportional to the current / flowing through the conductor. The more the current, greater is the force. Foc 1 (iii) The force F is directly proportional to the length L of the conductor inside the magnetic field. FL (iv) The force F is directly proportional to the strength of the applied magnetic field. The stronger the field, the greater is the force. If we represent the strength of the field by B, then Fox B Combining all these factors, Fx ILB sina"
+  }
+]
